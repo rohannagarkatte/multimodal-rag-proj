@@ -1,0 +1,30 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.9.2
+pydantic-settings==2.5.2
+python-multipart==0.0.9
+
+# Vector DB
+qdrant-client==1.11.1
+
+# Cache
+redis==5.0.8
+
+# Embeddings (local defaults)
+sentence-transformers==3.1.1
+
+# Audio/video processing
+opencv-python-headless==4.10.0.84
+ffmpeg-python==0.2.0
+
+# STT (uncomment when you wire in real transcription)
+# faster-whisper==1.0.3
+
+# Vision encoder (uncomment when you wire in real CLIP embeddings)
+# open_clip_torch==2.26.1
+# torch==2.4.1
+
+numpy==1.26.4
+
+# Batch ingestion + scheduling
+celery==5.4.0
